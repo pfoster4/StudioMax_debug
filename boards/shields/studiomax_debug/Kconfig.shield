@@ -1,0 +1,5 @@
+config SHIELD_STUDIOMAX_DEBUG_LEFT
+    def_bool $(shields_list_contains,studiomax_debug_left)
+
+config SHIELD_STUDIOMAX_DEBUG_RIGHT
+    def_bool $(shields_list_contains,studiomax_debug_right)
